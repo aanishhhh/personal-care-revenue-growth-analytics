@@ -1,0 +1,54 @@
+// Paste each definition separately into Power BI. Tables use New table, measures New measure.
+Total Revenue = SUM(weekly[revenue])
+Total GP = SUM(weekly[gross_profit])
+Total Units = SUM(weekly[units])
+Gross Margin = DIVIDE([Total GP], [Total Revenue])
+Tier Revenue = SUM(tier_weekly[revenue])
+Tier GP = SUM(tier_weekly[gross_profit])
+Segment Elasticity = SELECTEDVALUE(segment_elasticities[elasticity])
+CI Low = SELECTEDVALUE(segment_elasticities[low])
+CI High = SELECTEDVALUE(segment_elasticities[high])
+Immediate Lift = DIVIDE(SUM(promotion_events[incremental_units]),SUM(promotion_events[baseline_units]))
+Post Units = SUM(promotion_events[post_incremental_units])
+Net Incremental GP = SUM(promotion_events[incremental_gp])+SUM(promotion_events[post_incremental_gp])
+Retailer Profit per Subsidy = DIVIDE([Net Incremental GP],SUM(promotion_events[discount_subsidy]))
+Matched Events = COUNTROWS(promotion_events)
+
+// CALCULATED TABLES
+Price Change = GENERATESERIES(-0.10, 0.10, 0.05)
+Discount = GENERATESERIES(0, 0.30, 0.05)
+Waterfall Steps = DATATABLE("Step", STRING, "Order", INTEGER, {{"Zero increment",1},{"Promo GP change",2},{"Post GP change",3},{"Net versus baseline",4}})
+
+// MEASURES: use one brand selected and disconnected parameter slicers.
+Scenario GP =
+VAR p = SELECTEDVALUE('Price Change'[Value],0)
+VAR d = SELECTEDVALUE('Discount'[Value],0)
+RETURN IF(HASONEVALUE(scenario_grid[brand]),CALCULATE(SELECTEDVALUE(scenario_grid[scenario_gp]),FILTER(scenario_grid,ROUND(scenario_grid[price_change],4)=ROUND(p,4)&&ROUND(scenario_grid[discount],4)=ROUND(d,4))))
+
+Scenario Revenue =
+VAR p = SELECTEDVALUE('Price Change'[Value],0)
+VAR d = SELECTEDVALUE('Discount'[Value],0)
+RETURN IF(HASONEVALUE(scenario_grid[brand]),CALCULATE(SELECTEDVALUE(scenario_grid[scenario_revenue]),FILTER(scenario_grid,ROUND(scenario_grid[price_change],4)=ROUND(p,4)&&ROUND(scenario_grid[discount],4)=ROUND(d,4))))
+
+Scenario Units =
+VAR p = SELECTEDVALUE('Price Change'[Value],0)
+VAR d = SELECTEDVALUE('Discount'[Value],0)
+RETURN IF(HASONEVALUE(scenario_grid[brand]),CALCULATE(SELECTEDVALUE(scenario_grid[scenario_units]),FILTER(scenario_grid,ROUND(scenario_grid[price_change],4)=ROUND(p,4)&&ROUND(scenario_grid[discount],4)=ROUND(d,4))))
+
+Scenario Delta GP =
+VAR p = SELECTEDVALUE('Price Change'[Value],0)
+VAR d = SELECTEDVALUE('Discount'[Value],0)
+RETURN IF(HASONEVALUE(scenario_grid[brand]),CALCULATE(SELECTEDVALUE(scenario_grid[delta_gp]),FILTER(scenario_grid,ROUND(scenario_grid[price_change],4)=ROUND(p,4)&&ROUND(scenario_grid[discount],4)=ROUND(d,4))))
+
+Selected Delta Units =
+VAR p = SELECTEDVALUE('Price Change'[Value],0)
+VAR d = SELECTEDVALUE('Discount'[Value],0)
+RETURN IF(HASONEVALUE(scenario_grid[brand]),CALCULATE(SELECTEDVALUE(scenario_grid[selected_delta_units]),FILTER(scenario_grid,ROUND(scenario_grid[price_change],4)=ROUND(p,4)&&ROUND(scenario_grid[discount],4)=ROUND(d,4))))
+
+Other Brand Delta Units =
+VAR p = SELECTEDVALUE('Price Change'[Value],0)
+VAR d = SELECTEDVALUE('Discount'[Value],0)
+RETURN IF(HASONEVALUE(scenario_grid[brand]),CALCULATE(SELECTEDVALUE(scenario_grid[other_brand_delta_units]),FILTER(scenario_grid,ROUND(scenario_grid[price_change],4)=ROUND(p,4)&&ROUND(scenario_grid[discount],4)=ROUND(d,4))))
+
+Waterfall Value =
+SWITCH(SELECTEDVALUE('Waterfall Steps'[Step]),"Zero increment",0,"Promo GP change",SUM(promotion_events[incremental_gp]),"Post GP change",SUM(promotion_events[post_incremental_gp]),"Net versus baseline",[Net Incremental GP])

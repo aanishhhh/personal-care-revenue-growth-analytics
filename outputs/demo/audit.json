@@ -1,0 +1,24 @@
+{
+  "raw_movement": 14976,
+  "raw_products": 6,
+  "unmatched_upc": 0,
+  "flagged_or_missing_ok": 0,
+  "unparsed_sizes": 0,
+  "exact_duplicates_removed": 0,
+  "valid_rows": 14976,
+  "raw_minus_valid": 0,
+  "source": "demo",
+  "shap_requested": true,
+  "sha256": {
+    "upcsha.csv": "b39ca98a4cb7bf98b734e139556d17b6f72920e6bf68949df2d373c26e1d7d2c",
+    "wsha.csv": "305d92a4e58e3e8dbb863421409739c7b172cdc9e79ada5da2bd2157ddda96d7"
+  },
+  "train_end_week": 67,
+  "cohort_rows": 14976,
+  "overlap_store_weeks": 2496,
+  "coverage_fraction": 1.0,
+  "cohort_products": 6,
+  "shap_features": 41,
+  "rank_deficient_sku_coefficients": 0,
+  "rank_deficient_segment_coefficients": 0
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "1a2861017573804c2017",
+  "position": {
+    "x": 16,
+    "y": 16,
+    "z": 8,
+    "height": 112,
+    "width": 296,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_events"
+                    }
+                  },
+                  "Property": "Immediate Lift"
+                }
+              },
+              "queryRef": "promotion_events.Immediate Lift",
+              "nativeQueryRef": "Immediate Lift"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Immediate Lift'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "f93125f4c6c3c67e5df6",
+  "position": {
+    "x": 16,
+    "y": 320,
+    "z": 10,
+    "height": 164,
+    "width": 610,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "scenario_grid"
+                    }
+                  },
+                  "Property": "Selected Delta Units"
+                }
+              },
+              "queryRef": "scenario_grid.Selected Delta Units",
+              "nativeQueryRef": "Selected Delta Units"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Selected brand volume change'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

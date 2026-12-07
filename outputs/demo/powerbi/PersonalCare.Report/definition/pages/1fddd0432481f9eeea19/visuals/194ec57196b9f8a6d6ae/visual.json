@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "194ec57196b9f8a6d6ae",
+  "position": {
+    "x": 328,
+    "y": 192,
+    "z": 10,
+    "height": 112,
+    "width": 296,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "scenario_grid"
+                    }
+                  },
+                  "Property": "Scenario GP"
+                }
+              },
+              "queryRef": "scenario_grid.Scenario GP",
+              "nativeQueryRef": "Scenario GP"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Scenario GP'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

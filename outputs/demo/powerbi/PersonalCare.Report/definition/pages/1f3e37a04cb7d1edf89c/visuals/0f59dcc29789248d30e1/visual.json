@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "0f59dcc29789248d30e1",
+  "position": {
+    "x": 640,
+    "y": 16,
+    "z": 8,
+    "height": 112,
+    "width": 296,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_events"
+                    }
+                  },
+                  "Property": "Net Incremental GP"
+                }
+              },
+              "queryRef": "promotion_events.Net Incremental GP",
+              "nativeQueryRef": "Net Incremental GP"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Net Incremental GP'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

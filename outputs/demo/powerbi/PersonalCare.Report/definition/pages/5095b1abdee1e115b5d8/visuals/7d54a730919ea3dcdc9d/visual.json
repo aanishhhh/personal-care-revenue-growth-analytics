@@ -1,0 +1,144 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "7d54a730919ea3dcdc9d",
+  "position": {
+    "x": 16,
+    "y": 352,
+    "z": 3,
+    "height": 352,
+    "width": 1248,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "segment_elasticities"
+                    }
+                  },
+                  "Property": "demand_tier"
+                }
+              },
+              "queryRef": "segment_elasticities.demand_tier",
+              "nativeQueryRef": "demand_tier"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "segment_elasticities"
+                    }
+                  },
+                  "Property": "price_tier"
+                }
+              },
+              "queryRef": "segment_elasticities.price_tier",
+              "nativeQueryRef": "price_tier"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "segment_elasticities"
+                    }
+                  },
+                  "Property": "elasticity"
+                }
+              },
+              "queryRef": "segment_elasticities.elasticity",
+              "nativeQueryRef": "elasticity"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "segment_elasticities"
+                    }
+                  },
+                  "Property": "low"
+                }
+              },
+              "queryRef": "segment_elasticities.low",
+              "nativeQueryRef": "low"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "segment_elasticities"
+                    }
+                  },
+                  "Property": "high"
+                }
+              },
+              "queryRef": "segment_elasticities.high",
+              "nativeQueryRef": "high"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "segment_elasticities"
+                    }
+                  },
+                  "Property": "p_value"
+                }
+              },
+              "queryRef": "segment_elasticities.p_value",
+              "nativeQueryRef": "p_value"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "segment_elasticities"
+                    }
+                  },
+                  "Property": "rank_deficient"
+                }
+              },
+              "queryRef": "segment_elasticities.rank_deficient",
+              "nativeQueryRef": "rank_deficient"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Clustered intervals and identification diagnostics'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

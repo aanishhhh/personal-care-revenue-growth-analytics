@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "1bb69aee6b653d7aa06f",
+  "position": {
+    "x": 888,
+    "y": 144,
+    "z": 8,
+    "height": 330,
+    "width": 376,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_events"
+                    }
+                  },
+                  "Property": "Retailer Profit per Subsidy"
+                }
+              },
+              "queryRef": "promotion_events.Retailer Profit per Subsidy",
+              "nativeQueryRef": "Retailer Profit per Subsidy"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Profit per discount subsidy (retailer proxy)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

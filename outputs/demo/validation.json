@@ -1,0 +1,28 @@
+{
+  "source": "demo",
+  "scenario_zero_reconciled": true,
+  "sku_coefficients": 36,
+  "shap_features": 41,
+  "powerbi_pages": 4,
+  "powerbi_visuals": 28,
+  "embedded_tables": {
+    "weekly": 104,
+    "tier_weekly": 312,
+    "segment_elasticities": 9,
+    "elasticities": 36,
+    "promotion_events": 361,
+    "promotion_summary": 4,
+    "model_metrics": 2,
+    "scenario_grid": 105,
+    "scenario_baseline": 6,
+    "depth_response": 7,
+    "feature_importance": 54,
+    "Price Change": 5,
+    "Discount": 7,
+    "Waterfall Steps": 4
+  },
+  "warnings": [
+    "Synthetic data only.",
+    "Power BI Desktop opening, refresh and rendering not verified by this structural validator."
+  ]
+}

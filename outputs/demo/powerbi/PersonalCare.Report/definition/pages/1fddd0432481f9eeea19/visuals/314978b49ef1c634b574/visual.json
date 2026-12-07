@@ -1,0 +1,78 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "314978b49ef1c634b574",
+  "position": {
+    "x": 16,
+    "y": 500,
+    "z": 10,
+    "height": 204,
+    "width": 1248,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "depth_response"
+                    }
+                  },
+                  "Property": "discount_depth"
+                }
+              },
+              "queryRef": "depth_response.discount_depth",
+              "nativeQueryRef": "discount_depth"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "depth_response"
+                    }
+                  },
+                  "Property": "Predicted Units"
+                }
+              },
+              "queryRef": "depth_response.Predicted Units",
+              "nativeQueryRef": "Predicted Units"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Conditional demand response (not causal)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

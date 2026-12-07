@@ -1,0 +1,55 @@
+feature,importance,method,source
+ln_price,-0.001140643756937269,heldout permutation (log MAE),demo
+promo,0.011875586680516914,heldout permutation (log MAE),demo
+discount_depth,0.022602474838701637,heldout permutation (log MAE),demo
+season_sin,0.023419863126625834,heldout permutation (log MAE),demo
+season_cos,-0.001270845352370431,heldout permutation (log MAE),demo
+ln_p0,-0.0002860516703867,heldout permutation (log MAE),demo
+ln_p1,0.0027744431176718967,heldout permutation (log MAE),demo
+ln_p2,-0.0002959586752583898,heldout permutation (log MAE),demo
+ln_p3,-0.00017026371543578853,heldout permutation (log MAE),demo
+ln_p4,0.0008658895290862834,heldout permutation (log MAE),demo
+ln_p5,-0.00027135361085655246,heldout permutation (log MAE),demo
+upc,0.00029786130307554726,heldout permutation (log MAE),demo
+store,0.13597059153582206,heldout permutation (log MAE),demo
+numeric__ln_price,0.005637476876213009,SHAP mean absolute log units,demo
+numeric__promo,0.0672867425661437,SHAP mean absolute log units,demo
+numeric__discount_depth,0.0685071084267652,SHAP mean absolute log units,demo
+numeric__season_sin,0.06925941131435528,SHAP mean absolute log units,demo
+numeric__season_cos,0.015744111174089682,SHAP mean absolute log units,demo
+numeric__ln_p0,0.00609218471070379,SHAP mean absolute log units,demo
+numeric__ln_p1,0.010256601729820498,SHAP mean absolute log units,demo
+numeric__ln_p2,0.00926532798503085,SHAP mean absolute log units,demo
+numeric__ln_p3,0.007312151928512347,SHAP mean absolute log units,demo
+numeric__ln_p4,0.015523899447032783,SHAP mean absolute log units,demo
+numeric__ln_p5,0.006146471013629576,SHAP mean absolute log units,demo
+category__upc_100000,0.0005569266830336674,SHAP mean absolute log units,demo
+category__upc_100001,0.0005086459712537326,SHAP mean absolute log units,demo
+category__upc_100002,0.001287796235254742,SHAP mean absolute log units,demo
+category__upc_100003,0.0007528050823530724,SHAP mean absolute log units,demo
+category__upc_100004,0.0006546998173222915,SHAP mean absolute log units,demo
+category__upc_100005,0.00034565353987043744,SHAP mean absolute log units,demo
+category__store_1,0.0035328721301025935,SHAP mean absolute log units,demo
+category__store_2,0.018087350516485915,SHAP mean absolute log units,demo
+category__store_3,0.03919888925062113,SHAP mean absolute log units,demo
+category__store_4,0.0014516266933752347,SHAP mean absolute log units,demo
+category__store_5,0.02305752000079423,SHAP mean absolute log units,demo
+category__store_6,0.02274515800690836,SHAP mean absolute log units,demo
+category__store_7,0.011440285797208431,SHAP mean absolute log units,demo
+category__store_8,0.00042550274391977866,SHAP mean absolute log units,demo
+category__store_9,0.008180025774880598,SHAP mean absolute log units,demo
+category__store_10,0.023010126928916158,SHAP mean absolute log units,demo
+category__store_11,0.023073499120395014,SHAP mean absolute log units,demo
+category__store_12,0.013469732654496233,SHAP mean absolute log units,demo
+category__store_13,0.0,SHAP mean absolute log units,demo
+category__store_14,0.011456594484390868,SHAP mean absolute log units,demo
+category__store_15,0.012180480320078806,SHAP mean absolute log units,demo
+category__store_16,0.018926159665442047,SHAP mean absolute log units,demo
+category__store_17,0.012446152950854064,SHAP mean absolute log units,demo
+category__store_18,0.021944242875989756,SHAP mean absolute log units,demo
+category__store_19,0.01333060414638748,SHAP mean absolute log units,demo
+category__store_20,0.0042880499585090295,SHAP mean absolute log units,demo
+category__store_21,0.0014778905617755262,SHAP mean absolute log units,demo
+category__store_22,0.01325493080058912,SHAP mean absolute log units,demo
+category__store_23,0.007272336655835217,SHAP mean absolute log units,demo
+category__store_24,0.009331588117171207,SHAP mean absolute log units,demo

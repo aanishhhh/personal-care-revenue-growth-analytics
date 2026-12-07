@@ -1,0 +1,14 @@
+{
+  "name": "PersonalCareTheme",
+  "dataColors": [
+    "#2563A8",
+    "#07877D",
+    "#E2AA37",
+    "#B84C4C",
+    "#65788A",
+    "#9BB9CD"
+  ],
+  "background": "#EEF2F6",
+  "foreground": "#14273A",
+  "tableAccent": "#07877D"
+}

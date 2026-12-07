@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "1efc5184143d68861036",
+  "position": {
+    "x": 328,
+    "y": 16,
+    "z": 8,
+    "height": 112,
+    "width": 296,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_events"
+                    }
+                  },
+                  "Property": "Post Units"
+                }
+              },
+              "queryRef": "promotion_events.Post Units",
+              "nativeQueryRef": "Post Units"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Post Units'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

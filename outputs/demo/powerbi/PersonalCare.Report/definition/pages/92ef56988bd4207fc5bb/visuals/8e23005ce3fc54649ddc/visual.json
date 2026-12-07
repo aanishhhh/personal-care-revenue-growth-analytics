@@ -1,0 +1,92 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "8e23005ce3fc54649ddc",
+  "position": {
+    "x": 16,
+    "y": 510,
+    "z": 7,
+    "height": 194,
+    "width": 1248,
+    "tabOrder": 7
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "tier_weekly"
+                    }
+                  },
+                  "Property": "tier"
+                }
+              },
+              "queryRef": "tier_weekly.tier",
+              "nativeQueryRef": "tier"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "tier_weekly"
+                    }
+                  },
+                  "Property": "Tier Revenue"
+                }
+              },
+              "queryRef": "tier_weekly.Tier Revenue",
+              "nativeQueryRef": "Tier Revenue"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "tier_weekly"
+                    }
+                  },
+                  "Property": "Tier GP"
+                }
+              },
+              "queryRef": "tier_weekly.Tier GP",
+              "nativeQueryRef": "Tier GP"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Selected six-SKU cohort revenue'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+upc,price_oz,coverage,units,brand,description,tier,key,source
+100000,0.23123333333333332,1608,57180,1:1,Demo A shampoo 1,Budget,p0,demo
+100001,0.24760000000000001,1608,57678,2:2,Demo B shampoo 2,Budget,p1,demo
+100002,0.37132916666666665,1608,57369,3:3,Demo C shampoo 3,Core,p2,demo
+100003,0.3956708333333333,1608,57935,1:1,Demo A shampoo 4,Core,p3,demo
+100004,0.5783541666666667,1608,58061,2:2,Demo B shampoo 5,Premium,p4,demo
+100005,0.6210416666666667,1608,57522,3:3,Demo C shampoo 6,Premium,p5,demo

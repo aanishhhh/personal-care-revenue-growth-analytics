@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "056b7fd80be02e298374",
+  "position": {
+    "x": 16,
+    "y": 16,
+    "z": 10,
+    "height": 160,
+    "width": 404,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "scenario_grid"
+                    }
+                  },
+                  "Property": "brand"
+                }
+              },
+              "queryRef": "scenario_grid.brand",
+              "nativeQueryRef": "brand"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Select ONE brand'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

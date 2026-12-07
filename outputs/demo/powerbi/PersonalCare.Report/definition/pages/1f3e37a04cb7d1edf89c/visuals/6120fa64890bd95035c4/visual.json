@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "6120fa64890bd95035c4",
+  "position": {
+    "x": 652,
+    "y": 144,
+    "z": 8,
+    "height": 330,
+    "width": 220,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_events"
+                    }
+                  },
+                  "Property": "tier"
+                }
+              },
+              "queryRef": "promotion_events.tier",
+              "nativeQueryRef": "tier"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Choose segment'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

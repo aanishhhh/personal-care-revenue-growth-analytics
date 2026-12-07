@@ -1,0 +1,172 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "d6565e5a599bdc81a79a",
+  "position": {
+    "x": 16,
+    "y": 490,
+    "z": 8,
+    "height": 214,
+    "width": 1248,
+    "tabOrder": 8
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_summary"
+                    }
+                  },
+                  "Property": "tier"
+                }
+              },
+              "queryRef": "promotion_summary.tier",
+              "nativeQueryRef": "tier"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_summary"
+                    }
+                  },
+                  "Property": "events"
+                }
+              },
+              "queryRef": "promotion_summary.events",
+              "nativeQueryRef": "events"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_summary"
+                    }
+                  },
+                  "Property": "lift"
+                }
+              },
+              "queryRef": "promotion_summary.lift",
+              "nativeQueryRef": "lift"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_summary"
+                    }
+                  },
+                  "Property": "lift_low"
+                }
+              },
+              "queryRef": "promotion_summary.lift_low",
+              "nativeQueryRef": "lift_low"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_summary"
+                    }
+                  },
+                  "Property": "lift_high"
+                }
+              },
+              "queryRef": "promotion_summary.lift_high",
+              "nativeQueryRef": "lift_high"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_summary"
+                    }
+                  },
+                  "Property": "net_units"
+                }
+              },
+              "queryRef": "promotion_summary.net_units",
+              "nativeQueryRef": "net_units"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_summary"
+                    }
+                  },
+                  "Property": "net_gp"
+                }
+              },
+              "queryRef": "promotion_summary.net_gp",
+              "nativeQueryRef": "net_gp"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_summary"
+                    }
+                  },
+                  "Property": "net_gp_low"
+                }
+              },
+              "queryRef": "promotion_summary.net_gp_low",
+              "nativeQueryRef": "net_gp_low"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "promotion_summary"
+                    }
+                  },
+                  "Property": "net_gp_high"
+                }
+              },
+              "queryRef": "promotion_summary.net_gp_high",
+              "nativeQueryRef": "net_gp_high"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Matched events and bootstrap intervals'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
